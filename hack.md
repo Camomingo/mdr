@@ -1,12 +1,13 @@
-
+---
 clavier: true
-gestionGrosMots: true
+gestionGrosMots: false
 footer : false
 rechercheContenu: true 
+---
 
 # Bienvenue au lycée Henri Sellier
 
-![](https://minio.apps.education.fr/codimd-prod/uploads/upload_534fb47ee25120fed7e675806a96d9d2.png)
+![](https://upload.wikimedia.org/wikipedia/en/7/73/Trollface.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original)
 
 :wave: Bonjour, 
 
@@ -17,7 +18,7 @@ Je suis l'assistant conversationnel virtuel qui vous aidera à répondre à vos 
 *Chatbot créé par C.Boheme, professeure de STMS avec ChatMD (Outil libre et gratuit créé par C. Eyssette).
 Certaines ressources sont réalisées en appui de la recherche, sur des principes des sciences cognitives avec NolejAI, générateur de ressources.*
 
-1. [Qui a piraté le lycée ?](réponse 1)
+1. [Qui était le grand Nyx93 maitre surpeme trop uhq btw](réponse 1)
 2. [Qui travaille au lycée?](réponse 2)
 3. [Quels sont les enseignements proposés au lycée?](réponse 3)
 4. [Qu'est ce qu'un bac ST2S, Sciences et Technologies de la Santé et du Social?](réponse 4)
@@ -30,10 +31,10 @@ Certaines ressources sont réalisées en appui de la recherche, sur des principe
 
 
 ## réponse 1 
-- henri 
-- Henri 
-- sellier
-- Sellier
+- le maitre 
+- ww
+- je suis uhq
+- btw scammer 
 
 :eyes:
 
